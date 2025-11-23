@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/background03">
+
+    <!-- Main Content Container -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/main_content"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:padding="16dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toTopOf="@+id/bottom_navigation">
+
+        <!-- Title: Fantasy -->
+        <TextView
+            android:id="@+id/fantasyText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/fantasy"
+            android:textSize="24sp"
+            android:textColor="#CFD8DC"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="20dp"/>
+
+        <!-- ATLAS COMPLEX Book Entry -->
+        <ImageView
+            android:id="@+id/atlasComplexImage"
+            android:layout_width="80dp"
+            android:layout_height="100dp"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="20dp"
+            android:contentDescription="@string/ATLAS_COMPLEX_book_cover"
+            android:scaleType="centerCrop"
+            android:src="@drawable/fantacy01"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/fantasyText"/>
+
+        <TextView
+            android:id="@+id/atlasComplexText"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:text="@string/atlas_complex"
+            android:textColor="#CFD8DC"
+            android:textSize="18sp"
+            android:padding="8dp"
+            app:layout_constraintStart_toEndOf="@id/atlasComplexImage"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@id/atlasComplexImage"
+            app:layout_constraintBottom_toBottomOf="@id/atlasComplexImage"/>
+
+        <!-- ALL THIS TWISTED GLORY Book Entry -->
+        <ImageView
+            android:id="@+id/allThisTwistedGloryImage"
+            android:layout_width="80dp"
+            android:layout_height="100dp"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="16dp"
+            android:contentDescription="@string/ALL_THIS_TWISTED_GLORY_book_cover"
+            android:scaleType="centerCrop"
+            android:src="@drawable/fantacy02"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/atlasComplexImage"/>
+
+        <TextView
+            android:id="@+id/allThisTwistedGloryText"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:text="@string/all_this_twisted_glory"
+            android:textColor="#CFD8DC"
+            android:textSize="18sp"
+            android:padding="8dp"
+            app:layout_constraintStart_toEndOf="@id/allThisTwistedGloryImage"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@id/allThisTwistedGloryImage"
+            app:layout_constraintBottom_toBottomOf="@id/allThisTwistedGloryImage"/>
+
+        <!-- CROWN OF STARLIGHT Book Entry -->
+        <ImageView
+            android:id="@+id/crownOfStarlightImage"
+            android:layout_width="80dp"
+            android:layout_height="100dp"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="16dp"
+            android:contentDescription="@string/CROWN_OF_STARLIGHT_book_cover"
+            android:scaleType="centerCrop"
+            android:src="@drawable/fantacy03"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/allThisTwistedGloryImage"/>
+
+        <TextView
+            android:id="@+id/crownOfStarlightText"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:text="@string/crown_of_starlight"
+            android:textColor="#CFD8DC"
+            android:textSize="18sp"
+            android:padding="8dp"
+            app:layout_constraintStart_toEndOf="@id/crownOfStarlightImage"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@id/crownOfStarlightImage"
+            app:layout_constraintBottom_toBottomOf="@id/crownOfStarlightImage"/>
+
+        <!-- SO LET THEM BURN Book Entry -->
+        <ImageView
+            android:id="@+id/soLetThemBurnImage"
+            android:layout_width="80dp"
+            android:layout_height="100dp"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="16dp"
+            android:contentDescription="@string/SO_LET_THEM_BURN_book_cover"
+            android:scaleType="centerCrop"
+            android:src="@drawable/fantacy04"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/crownOfStarlightImage"/>
+
+        <TextView
+            android:id="@+id/soLetThemBurnText"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:text="@string/so_let_them_burn"
+            android:textColor="#CFD8DC"
+            android:textSize="18sp"
+            android:padding="8dp"
+            app:layout_constraintStart_toEndOf="@id/soLetThemBurnImage"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@id/soLetThemBurnImage"
+            app:layout_constraintBottom_toBottomOf="@id/soLetThemBurnImage"/>
+
+        <!-- BRIDE Book Entry -->
+        <ImageView
+            android:id="@+id/brideImage"
+            android:layout_width="80dp"
+            android:layout_height="100dp"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="16dp"
+            android:contentDescription="@string/BRIDE_book_cover"
+            android:scaleType="centerCrop"
+            android:src="@drawable/fantacy05"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/soLetThemBurnImage"/>
+
+        <TextView
+            android:id="@+id/brideText"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:text="@string/bride"
+            android:textColor="#CFD8DC"
+            android:textSize="18sp"
+            android:padding="8dp"
+            app:layout_constraintStart_toEndOf="@id/brideImage"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@id/brideImage"
+            app:layout_constraintBottom_toBottomOf="@id/brideImage"/>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <!-- Bottom Navigation Bar -->
+    <include
+        android:id="@+id/bottom_navigation"
+        layout="@layout/bottom_nav_bar"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

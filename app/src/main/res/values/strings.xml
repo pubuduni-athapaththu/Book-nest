@@ -1,0 +1,326 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name">BookNest_02</string>
+    <string name="welcome_text">Welcome to Book Nest</string>
+    <string name="continue_with_google">Continue with Google</string>
+    <string name="create_account">Create Account</string>
+    <string name="have_account">I have an Account</string>
+    <string name="choose_genre_text">Choose The Book Genre You Like</string>
+    <string name="comics">Comics</string>
+    <string name="horror">Horror</string>
+    <string name="fantasy">Fantasy</string>
+    <string name="thriller">Thriller</string>
+    <string name="comedy">Comedy</string>
+    <string name="travel">Travel</string>
+    <string name="children">Children\'s</string>
+    <string name="romance">Romance</string>
+    <string name="fairy">Fairy</string>
+    <string name="food_drinks">Food and Drinks</string>
+    <string name="skip">SKIP</string>
+    <string name="continue_button">Continue</string>
+    <string name="select_age_text">Select Age range for better content</string>
+    <string name="age_14_17">14–17</string>
+    <string name="age_18_24">18–24</string>
+    <string name="age_25_29">25–29</string>
+    <string name="age_30_34">30–34</string>
+    <string name="age_35_39">35–39</string>
+    <string name="age_40_44">40–44</string>
+    <string name="age_45_49">45–49</string>
+    <string name="age_50_60">50–60</string>
+    <string name="skip_age">SKIP</string>
+    <string name="continue_age">Continue</string>
+    <string name="fantasy_text"># Fantasy</string>
+<string name="atlas_complex">ATLAS COMPLEX</string>
+    <string name="all_this_twisted_glory">ALL THIS TWISTED GLORY</string>
+    <string name="crown_of_starlight">CROWN OF STARLIGHT</string>
+    <string name="so_let_them_burn">SO LET THEM BURN</string>
+    <string name="bride">BRIDE</string>
+   <string name="ATLAS_COMPLEX_book_cover">vATLAS COMPLEX book cover</string>
+   <string name="ALL_THIS_TWISTED_GLORY_book_cover">ALL THIS TWISTED GLORY book cover</string>
+    <string name="CROWN_OF_STARLIGHT_book_cover">CROWN OF STARLIGHT book cover</string>
+    <string name="SO_LET_THEM_BURN_book_cover">SO LET THEM BURN book cover</string>
+    <string name="BRIDE_book_cover">BRIDE book cover</string>
+<string name="home">Home</string>
+    <string name="profile">Profile</string>
+    <string name="about">About</string>
+    <string name="save">Save</string>
+
+
+        <string name="personal_info_title">Personal info</string>
+        <string name="name_label">Name:</string>
+        <string name="name_hint">Enter your name</string>
+        <string name="email_label">Email:</string>
+        <string name="email_hint">Enter your email</string>
+        <string name="password_label">Password:</string>
+        <string name="password_hint">Enter your password</string>
+        <string name="dob_label">Date of Birth:</string>
+        <string name="dob_hint">DD/MM/YYYY</string>
+        <string name="save_button">Save</string>
+
+
+        <string name="home_label">Home</string>
+        <string name="profile_label">Profile</string>
+        <string name="about_label">About</string>
+
+
+        <string name="home_icon_content">Home icon</string>
+        <string name="profile_icon_content">Profile icon</string>
+        <string name="about_icon_content">About icon</string>
+    <string name="password">Password:</string>
+    <string name="personal_info">Personal info</string>
+    <string name="name">Name:</string>
+
+    <string name="email">Email:</string>
+    <string name="date_of_birth">Date of Birth:</string>
+
+
+        <string name="account_settings_title">Account Settings</string>
+
+
+
+        <string name="notifications">Notifications</string>
+        <string name="preferences">Preferences</string>
+        <string name="security">Security</string>
+        <string name="language">Language</string>
+        <string name="feedback">Feedback</string>
+        <string name="logout">Log out</string>
+
+             <!-- Content Descriptions -->
+        <string name="personal_info_icon">Personal information icon</string>
+        <string name="notifications_icon">Notifications icon</string>
+        <string name="preferences_icon">Preferences icon</string>
+        <string name="security_icon">Security icon</string>
+        <string name="language_icon">Language icon</string>
+        <string name="feedback_icon">Feedback icon</string>
+        <string name="logout_icon">Logout icon</string>
+        <string name="home_icon">Home icon</string>
+        <string name="profile_icon">Profile icon</string>
+        <string name="about_icon">About icon</string>
+
+
+        <!-- Page 07 - Create Account Screen -->
+        <string name="create_account_title">Create Account</string>
+        <string name="confirm_password_label">Confirm Password</string>
+        <string name="confirm_password_hint">Re-enter your password</string>
+        <string name="sign_up_button">Sign Up</string>
+        <string name="social_login_prompt">Or sign up with</string>
+
+        <!-- Content Descriptions -->
+        <string name="app_logo_desc">Book Nest Logo</string>
+        <string name="google_login_desc">Sign up with Google</string>
+        <string name="facebook_login_desc">Sign up with Facebook</string>
+        <string name="home_icon_desc">Home</string>
+        <string name="profile_icon_desc">Profile</string>
+        <string name="about_icon_desc">About</string>
+
+
+        <!-- Page 08 - Book Details Screen -->
+        <string name="book_cover_desc">Cover of ATLAS COMPLEX</string>
+        <string name="book_description_title">Description</string>
+        <string name="book_sample_description">ATLAS COMPLEX is a mythical naval empire featuring advanced fleets and floating fortresses in a fantastical oceanic world. Follow the journey of Captain Elias as he navigates political intrigue and ancient magic.</string>
+        <string name="read_now">Read Now</string>
+        <string name="add_to_library">Add to Library</string>
+
+
+        <!-- Page 09 - Reading Screen -->
+        <string name="back_button_desc">Back to book details</string>
+        <string name="bookmark_desc">Bookmark this page</string>
+        <string name="font_settings_desc">Font settings</string>
+        <string name="prev_chapter">Previous Chapter</string>
+        <string name="next_chapter">Next Chapter</string>
+
+        <!-- Book Sample Content -->
+        <string name="book_sample_content">
+        Chapter 1: The Last Ember\n\n
+        The ancient city of Eldwyn slept under a blanket of stars, its once-great towers now shadows of their former glory.
+        Lyra tightened her cloak against the chill wind as she climbed the worn steps of the Ember Sanctuary…\n\n
+        The Great Pyre flickered weakly, its light barely illuminating the sacred chamber.
+        For centuries it had burned with the magic of their ancestors, but now only one ember remained.\n\n
+        "This cannot be," Lyra whispered, her breath forming clouds in the cold air.
+        The legends spoke of what would happen when the last ember faded - eternal darkness would consume Eldwyn.
+    </string>
+
+        <!-- Navigation -->
+
+        <string name="library_icon_desc">Library</string>
+        <string name="bookmarks_icon_desc">Bookmarks</string>
+
+        <string name="library_label">Library</string>
+        <string name="bookmarks_label">Bookmarks</string>
+    <string name="Book">Book </string>
+    <string name="Nest">Nest.. </string>
+    <string name="Next">Next.. </string>
+    <string name="Skip">Skip</string>
+    <string name="Continue">Continue</string>
+    <string name="Choose_The_Book_Genre_You_Like">Choose The Book Genre You Like</string>
+
+    <string name="Select_Age_range_for_better_content">Select Age range for better content</string>
+<string name="Fantasy">Fantasy</string>
+    <string name="log_in">Login..</string>
+    <string name="Emil">Email</string>
+    <string name="Email">Email:</string>
+
+
+        <!-- Category Names -->
+            <string name="bang">BANG</string>
+        <string name="brewinndesh">BREWINNDESH</string>
+
+        <!-- Category Content Descriptions (for accessibility) -->
+        <string name="fantasy_desc">Fantasy category icon</string>
+        <string name="comedy_desc">Comedy category icon</string>
+        <string name="romance_desc">Romance category icon</string>
+        <string name="children_desc">Children\'s category icon</string>
+        <string name="bang_desc">BANG category icon</string>
+        <string name="brewinndesh_desc">BREWINNDESH category icon</string>
+        <string name="comics_desc">Comics category icon</string>
+        <string name="travel_desc">Travel category icon</string>
+        <string name="food_drinks_desc">Food and Drinks category icon</string>
+        <string name="thriller_desc">Thriller category icon</string>
+        <string name="fairy_desc">Fairy category icon</string>
+        <string name="horror_desc">Horror category icon</string>
+    <string name="book_title">ATLAS COMPLEX</string>
+    <string name="book_author">Author: John Doe</string>
+    <string name="book_rating">4.5</string>
+    <string name="book_description">ATLAS COMPLEX is a mythical naval empire featuring advanced fleets and floating fortresses in a fantastical oceanic world. Follow the journey of Captain Elias as he navigates political intrigue and ancient magic.</string>
+    <string name="read_now_button">Read Now</string>
+    <string name="add_to_library_button">Add to Library</string>
+    <string name="back_button">Back</string>
+    <string name="bookmark_button">Bookmark</string>
+    <string name="font_settings_button">Font Settings</string>
+    <string name="previous_chapter_button">Previous Chapter</string>
+    <string name="next_chapter_button">Next Chapter</string>
+    <string name="book_sample_content_chapter_1">Chapter 1: The Last Ember
+The ancient city of Eldwyn slept under a blanket of stars, its once
+    great towers now shadows of their former glory. Lyra tightened her cloak against
+    the chill wind as she climbed the worn steps of the Ember Sanctuary…</string>
+    <string name="book_sample_content_chapter_2">The Great Pyre flickered weakly, its light barely illuminating the sacred chamber. For centuries it had burned with the magic of their ancestors, but now only one ember remained.</string>
+
+    <string name="book_sample_content_chapter_3">“This cannot be,” Lyra whispered, her breath forming clouds in the cold air. The legends spoke of what would happen when the last ember faded – eternal darkness would consume Eldwyn.</string>
+
+    <string name="olivia_blake">OLIVIA BLAKE</string>
+    <string name="Home">Home</string>
+    <string name="font_settings">Font settings</string>
+    <string name="in_the_ancient_city_of_eldwyn_where_magic_once_flowed_like_rivers_through_cobblestone_streets_the_flames_of_power_were_slowly_dying_the_great_pyre_a_colossal_crystal_that_channeled_the_city_s_magic_had_dimmed_to_a_faint_glow_only_one_ember_remained_a_single_spark_of_hope_guarded_by_the_last_emberkeeper_a_young_woman_named_lyra_n_nlyra_was_an_orphan_raised_within_the_halls_of_the_ember_sanctuary_trained_to_protect_the_pyre_one_evening_as_twilight_bathed_the_city_in_hues_of_gold_and_crimson_the_pyre_flickered_violently_shadows_danced_on_the_walls_as_the_crystal_pulsed_with_an_eerie_light_lyra_knew_something_was_terribly_wrong_n_nlegends_spoke_of_an_ancient_curse_one_that_would_shroud_eldwyn_in_eternal_darkness_if_the_pyre_ever_went_out_to_save_her_city_lyra_needed_to_find_the_lost_flameheart_an_enchanted_gemstone_hidden_deep_within_the_abyssal_forest_with_nothing_but_a_rusty_dagger_a_worn_cloak_and_the_tiny_ember_sealed_in_a_lantern_she_ventured_into_the_wilderness_n_nthe_forest_was_alive_with_whispers_creatures_of_shadow_stalking_her_every_step_lyra_s_heart_pounded_but_she_kept_moving_following_the_faint_pull_of_the_ember_as_dawn_broke_she_reached_the_heart_of_the_forest_where_a_massive_stone_arch_marked_the_entrance_to_the">In the ancient city of Eldwyn, where magic once flowed like rivers through cobblestone streets, the flames of power were slowly dying. The Great Pyre, a colossal crystal that channeled the city\'s magic, had dimmed to a faint glow. Only one ember remained - a single spark of hope guarded by the last Emberkeeper, a young woman named Lyra.\n\nLyra was an orphan, raised within the halls of the Ember Sanctuary, trained to protect the Pyre. One evening, as twilight bathed the city in hues of gold and crimson, the Pyre flickered violently. Shadows danced on the walls as the crystal pulsed with an eerie light. Lyra knew something was terribly wrong.\n\nLegends spoke of an ancient curse - one that would shroud Eldwyn in eternal darkness if the Pyre ever went out. To save her city, Lyra needed to find the lost Flameheart, an enchanted gemstone hidden deep within the Abyssal Forest. With nothing but a rusty dagger, a worn cloak, and the tiny ember sealed in a lantern, she ventured into the wilderness.\n\nThe forest was alive with whispers, creatures of shadow stalking her every step. Lyra\'s heart pounded, but she kept moving, following the faint pull of the ember. As dawn broke, she reached the heart of the forest, where a massive stone arch marked the entrance to the...</string>
+    <string name="previous_chapter">Previous Chapter</string>
+    <string name="bookmark">Bookmark</string>
+    <string name="todo">TODO</string>
+    <string name="Todo">TODO</string>
+    <string name="dd_mm_yyyy">DD/MM/YYYY</string>
+    <string name="enter_your_email">Enter your email</string>
+    <string name="enter_your_name">Enter your name</string>
+    <string name="enter_your_password">Enter your password</string>
+    <string name="dob">Date of Birth:</string>
+    <string name="email_address">Email Address:</string>
+    <string name="name_address">Name:</string>
+    <string name="password_address">Password:</string>
+    <string name="atlas_complex_cover">atlas_complex_cover:</string>
+    <string name="twisted_glory_cover">twisted_glory_cover:</string>
+    <string name="crown_starlight_cover">crown_starlight_cover:</string>
+    <string name="let_them_burn_cover">let_them_burn_cover:</string>
+    <string name="bride_cover">bride_cover:</string>
+    <string name="fantasy_cover">fantasy_cover:</string>
+    <string name="comedy_cover">comedy_cover:</string>
+    <string name="romance_cover">romance_cover:</string>
+    <string name="children_cover">children_cover:</string>
+    <string name="bang_cover">bang_cover:</string>
+    <string name="brewinndesh_cover">brewinndesh_cover:</string>
+    <string name="comics_cover">comics_cover:</string>
+
+    <string name="travel_cover">travel_cover:</string>
+    <string name="food_drinks_cover">food_drinks_cover:</string>
+    <string name="thriller_cover">thriller_cover:</string>
+
+    <string name="fairy_cover">fairy_cover:</string>
+    <string name="horror_cover">horror_cover:</string>
+    <string name="atlas_complex_details" />
+    <string name="twisted_glory_details" />
+    <string name="crown_starlight_details" />
+    <string name="let_them_burn_details" />
+    <string name="bride_details" />
+    <string name="page7">Page 7 content</string>
+    <string name="book_atlas_complex">Atlas Complex</string>
+    <string name="book_all_this_twisted_glory">All This Twisted Glory</string>
+    <string name="book_crown_of_starlight">Crown of Starlight</string>
+
+    <string name="book_so_let_them_burn">So Let Them Burn</string>
+    <string name="book_bride">Bride</string>
+    <string name="book_fantasy">Fantasy</string>
+    <string name="book_comedy">Comedy</string>
+    <string name="book_romance">Romance</string>
+    <string name="book_children">Children\'s</string>
+
+
+
+
+    <!-- Authors -->
+    <string name="atlas_complex_author">Olivie Blake</string>
+    <string name="twisted_glory_author">Tahereh Mafi</string>
+    <string name="crown_starlight_author">Sarah J. Maas</string>
+    <string name="let_them_burn_author">Rin Chupeco</string>
+    <string name="bride_author">Ali Hazelwood</string>
+
+    <!-- Descriptions -->
+    <string name="atlas_complex_description">The final installment in The Atlas Six trilogy…</string>
+    <string name="twisted_glory_description">The highly anticipated third novel…</string>
+    <string name="crown_starlight_description">A thrilling fantasy romance…</string>
+    <string name="let_them_burn_description">A fiery tale of rebellion…</string>
+    <string name="bride_description">A supernatural romantic comedy…</string>
+
+    <!-- Defaults -->
+    <string name="default_book_title">Book Title</string>
+    <string name="default_author">Author Name</string>
+    <string name="default_description">Book description not available</string>
+
+
+    <string name="atlas_complex_chapter_1_content">[Chapter 1 content here…]</string>
+
+
+
+
+    <string name="font_size">Font Size</string>
+    <string name="font_style">Font Style</string>
+    <string name="sans_serif">Sans Serif</string>
+    <string name="serif">Serif</string>
+    <string name="monospace">Monospace</string>
+    <string name="apply">Apply</string>
+    <string name="cancel">Cancel</string>
+    <string name="font_size_sp">%dsp</string>
+    <string name="atlas_complex_chapter_1" tools:ignore="DuplicateDefinition">Chapter 1</string>
+    <string name="atlas_complex_chapter_2" tools:ignore="DuplicateDefinition">Chapter 2</string>
+
+    <string name="chapterTitle">chapterTitle</string>
+    <string name="atlas_complex_chapter_4">Chapter 4</string>
+    <string name="atlas_complex_chapter_5">Chapter 5</string>
+    <string name="bookId">bookId</string>
+       <string name="library">Library</string>
+    <string name="account_settings">account_settings</string>
+    <string name="log_out">Log out</string>
+    <string name="bookmarks">Bookmarks</string>
+    <string name="library_icon">Library icon</string>
+    <string name="bookmarks_icon">Bookmarks icon</string>
+
+    <string name="account_settings_icon">Account Settings icon</string>
+    <string name="account_settings_label">Account Settings</string>
+    <string name="log_out_icon">Log out icon</string>
+    <string name="log_out_label">Log out</string>
+
+    <string name="book_cover_image">Book Cover Image</string>
+    <string name="book_title_text">Book Title</string>
+    <string name="book_author_text">Book Author</string>
+
+    <string name="book_description_text">Book Description</string>
+    <string name="read_now_button_text">Read Now</string>
+    <string name="add_to_library_button_text">Add to Library</string>
+
+    <string name="back_button_image">Back Button</string>
+    <string name="bookmark_button_image">Bookmark Button</string>
+    <string name="font_settings_button_image">Font Settings Button</string>
+    <string name="previous_chapter_button_text">Previous Chapter</string>
+    <string name="next_chapter_button_text">Next Chapter</string>
+    <string name="book_sample_content_text">Book Sample Content</string>
+    <string name="home1">Home</string>
+    <string name="home3">Home</string>
+    <string name="library1">Library</string>
+    <string name="profile1">Profile</string>
+
+
+</resources>

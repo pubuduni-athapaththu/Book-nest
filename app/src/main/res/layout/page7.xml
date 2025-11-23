@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/background03"
+    android:padding="8dp">
+
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:columnCount="2"
+        android:rowCount="2"
+        android:alignmentMode="alignMargins">
+
+
+        <LinearLayout
+            android:id="@+id/childrenLayout"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_columnWeight="1"
+            android:layout_margin="4dp"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="8dp"
+            tools:ignore="UselessParent">
+
+        </LinearLayout>
+
+        <ImageView
+            android:id="@+id/page7Image"
+            android:layout_width="match_parent"
+            android:layout_height="793dp"
+            android:layout_row="0"
+            android:layout_column="0"
+            android:contentDescription="@string/page7"
+            android:scaleType="centerCrop"
+            android:src="@drawable/page7"
+            tools:ignore="ImageContrastCheck" />
+    </GridLayout>
+</ScrollView>

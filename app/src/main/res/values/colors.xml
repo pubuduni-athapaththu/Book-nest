@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <style name="RatingBar" parent="Widget.AppCompat.RatingBar.Small">
+        <item name="colorControlNormal">#757575</item>
+        <item name="colorControlActivated">#FFD700</item>
+        <item name="android:progressBackgroundTint">#757575</item>
+        <item name="android:progressTint">#FFD700</item>
+        <item name="android:indeterminateTint">#FFD700</item>
+
+
+
+
+    </style>
+</resources>

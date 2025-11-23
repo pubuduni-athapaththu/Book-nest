@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/background03"
+    android:baselineAligned="false"
+    android:theme="@style/Theme.AppCompat.Light">
+
+    <!-- App Bar (placeholder - add your app bar content here if needed) -->
+    <LinearLayout
+        android:id="@+id/appBar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="#1E1E1E"
+        android:orientation="horizontal"
+        android:visibility="gone"/>
+
+    <!-- Reading Content -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@id/readingControls"
+        android:layout_below="@id/appBar"
+        android:padding="24dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="ATLAS COMPLEX"
+                android:textColor="#000000"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:layout_marginBottom="16dp"
+                tools:ignore="HardcodedText" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/olivia_blake"
+                android:textColor="#000000"
+                android:textSize="16sp"
+                android:gravity="center"
+                android:layout_marginBottom="32dp"/>
+
+            <TextView
+                android:id="@+id/bookContentText"
+                style="?android:attr/buttonBarStyle"
+                android:layout_width="match_parent"
+                android:layout_height="458dp"
+                android:lineSpacingMultiplier="1.4"
+                android:text="@string/in_the_ancient_city_of_eldwyn_where_magic_once_flowed_like_rivers_through_cobblestone_streets_the_flames_of_power_were_slowly_dying_the_great_pyre_a_colossal_crystal_that_channeled_the_city_s_magic_had_dimmed_to_a_faint_glow_only_one_ember_remained_a_single_spark_of_hope_guarded_by_the_last_emberkeeper_a_young_woman_named_lyra_n_nlyra_was_an_orphan_raised_within_the_halls_of_the_ember_sanctuary_trained_to_protect_the_pyre_one_evening_as_twilight_bathed_the_city_in_hues_of_gold_and_crimson_the_pyre_flickered_violently_shadows_danced_on_the_walls_as_the_crystal_pulsed_with_an_eerie_light_lyra_knew_something_was_terribly_wrong_n_nlegends_spoke_of_an_ancient_curse_one_that_would_shroud_eldwyn_in_eternal_darkness_if_the_pyre_ever_went_out_to_save_her_city_lyra_needed_to_find_the_lost_flameheart_an_enchanted_gemstone_hidden_deep_within_the_abyssal_forest_with_nothing_but_a_rusty_dagger_a_worn_cloak_and_the_tiny_ember_sealed_in_a_lantern_she_ventured_into_the_wilderness_n_nthe_forest_was_alive_with_whispers_creatures_of_shadow_stalking_her_every_step_lyra_s_heart_pounded_but_she_kept_moving_following_the_faint_pull_of_the_ember_as_dawn_broke_she_reached_the_heart_of_the_forest_where_a_massive_stone_arch_marked_the_entrance_to_the"
+                android:textColor="#000000"
+                android:textSize="16sp"
+                tools:ignore="VisualLintLongText" />
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Reading Controls -->
+    <LinearLayout
+        android:id="@+id/readingControls"
+        style="?android:attr/buttonBarButtonStyle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_above="@id/bottom_navigation"
+        android:background="#252525"
+        android:baselineAligned="false"
+        android:orientation="horizontal"
+        android:padding="16dp">
+
+        <Button
+            android:id="@+id/prevChapterButton"
+            style="?android:attr/buttonBarButtonStyle"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:text="@string/previous_chapter"
+            android:textColor="#CFD8DC"
+            android:backgroundTint="#333333"
+            android:layout_marginEnd="8dp"
+            tools:ignore="VisualLintButtonSize" />
+
+        <Button
+            android:id="@+id/nextChapterButton"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:baselineAligned="false"
+            android:text="Next Chapter"
+            android:textColor="#1E1E1E"
+            android:backgroundTint="#CFD8DC"
+            android:layout_marginStart="8dp"
+            tools:ignore="ButtonStyle,HardcodedText,VisualLintButtonSize" />
+    </LinearLayout>
+
+    <!-- Bottom Navigation Bar -->
+    <include
+        android:id="@+id/bottom_navigation"
+        layout="@layout/bottom_nav_bar"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_alignParentBottom="true"/>
+</RelativeLayout>
